@@ -1,0 +1,109 @@
+# Repo GitHub: easysains/porto
+backend:
+  name: github
+  repo: easysains/porto
+  branch: main
+
+locale: id
+media_folder: img
+public_folder: /img
+
+collections:
+  - name: halaman
+    label: Isi Web
+    files:
+      - name: situs
+        label: Semua isi portofolio
+        file: content/site.json
+        format: json
+        fields:
+          - label: Profil
+            name: profil
+            widget: object
+            fields:
+              - {label: Nama, name: nama, widget: string}
+              - {label: Jabatan, name: jabatan, widget: string}
+              - {label: Instansi, name: instansi, widget: string}
+              - {label: Foto, name: foto, widget: image}
+              - {label: Teks kecil di atas judul, name: eyebrow, widget: string}
+              - {label: Judul besar, name: judul_hero, widget: string}
+              - {label: Kata yang diwarnai emas (harus ada di judul), name: sorot_hero, widget: string, required: false}
+              - {label: Paragraf pengantar, name: pengantar, widget: text}
+              - label: Ringkasan di kartu profil
+                name: ringkas
+                widget: list
+                fields:
+                  - {label: Label, name: label, widget: string}
+                  - {label: Isi, name: isi, widget: string}
+          - label: Tentang
+            name: tentang
+            widget: object
+            fields:
+              - {label: Judul, name: judul, widget: string}
+              - {label: Paragraf, name: paragraf, widget: list, field: {label: Paragraf, name: p, widget: text}}
+              - {label: Keahlian, name: keahlian, widget: list}
+          - label: Fokus kerja
+            name: fokus
+            widget: list
+            summary: "{{fields.judul}}"
+            fields:
+              - {label: Kategori, name: tag, widget: string}
+              - {label: Judul, name: judul, widget: string}
+              - {label: Uraian, name: isi, widget: text}
+          - label: Kredensial dan sertifikat
+            name: kredensial
+            widget: list
+            summary: "{{fields.judul}}"
+            fields:
+              - {label: Jenis, name: jenis, widget: select, options: [{label: Kredensial mikro, value: mikro}, {label: Sertifikat kompetensi, value: kompetensi}, {label: Pelatihan, value: pelatihan}]}
+              - {label: Nama kredensial/sertifikat, name: judul, widget: string}
+              - {label: Penerbit, name: penerbit, widget: string}
+              - {label: Tanggal terbit, name: terbit, widget: string}
+              - {label: Nomor/ID, name: id, widget: string, required: false}
+              - {label: Tautan verifikasi, name: tautan, widget: string, required: false}
+              - {label: Tandai sebagai contoh, name: contoh, widget: boolean, default: false}
+          - label: Tulisan
+            name: tulisan
+            widget: list
+            summary: "{{fields.judul}}"
+            fields:
+              - {label: Jenis, name: jenis, widget: string}
+              - {label: Judul, name: judul, widget: string}
+              - {label: Keterangan, name: keterangan, widget: string}
+              - {label: Status (mis. Dalam revisi), name: status, widget: string, required: false}
+              - {label: Tautan, name: tautan, widget: string, required: false}
+          - label: Riset
+            name: riset
+            widget: object
+            fields:
+              - {label: Judul, name: judul, widget: string}
+              - {label: Paragraf, name: paragraf, widget: list, field: {label: Paragraf, name: p, widget: text}}
+          - label: Kegiatan (webinar/acara)
+            name: kegiatan
+            widget: list
+            summary: "{{fields.tanggal}} · {{fields.judul}}"
+            fields:
+              - {label: Tanggal, name: tanggal, widget: string}
+              - {label: Nama kegiatan, name: judul, widget: string}
+              - {label: Peran, name: peran, widget: select, options: [Narasumber, Moderator, Pelaksana, Tim pelaksana, Notulis, Peserta, Panitia]}
+              - {label: Keterangan, name: keterangan, widget: string}
+              - {label: Tandai sebagai contoh, name: contoh, widget: boolean, default: false}
+          - label: EzSains
+            name: ezsains
+            widget: object
+            fields:
+              - {label: Judul, name: judul, widget: string}
+              - {label: Uraian, name: isi, widget: text}
+              - {label: Alur video, name: alur, widget: list}
+              - {label: Contoh judul video, name: contoh_video, widget: string, required: false}
+              - {label: Tautan YouTube, name: tautan, widget: string, required: false}
+          - label: Kontak
+            name: kontak
+            widget: object
+            fields:
+              - {label: Judul, name: judul, widget: string}
+              - {label: Uraian, name: isi, widget: text}
+              - {label: Email, name: email, widget: string, required: false}
+              - {label: LinkedIn, name: linkedin, widget: string, required: false}
+              - {label: Google Scholar, name: scholar, widget: string, required: false}
+              - {label: YouTube, name: youtube, widget: string, required: false}
