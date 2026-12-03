@@ -1,18 +1,27 @@
 {
   "profil": {
-    "nama": "Arif Susanto",
-    "jabatan": "Penelaah Teknis Kebijakan",
-    "instansi": "Direktorat SMK, Kemendikdasmen",
     "foto": "/img/foto.jpg",
-    "eyebrow": "Pendidikan Vokasi · Kebijakan SMK · Pengembangan Guru",
+    "nama": "Arif Susanto",
     "judul_hero": "Menyiapkan guru SMK yang terus bertumbuh.",
-    "sorot_hero": "terus bertumbuh",
-    "pengantar": "Saya Penelaah Teknis Kebijakan di Direktorat SMK Kemendikdasmen dan menempuh S2 Pendidikan Teknologi dan Kejuruan di Universitas Negeri Yogyakarta. Fokus saya: kredensial mikro guru, pembelajaran mendalam, dan pemanfaatan data untuk kebijakan SMK.",
+    "instansi": "Direktorat SMK, Kemendikdasmen",
+    "eyebrow": "Pendidikan Vokasi · Kebijakan SMK · Pengembangan Guru",
+    "pengantar": "Saya adalah seorang Penelaah Teknis Kebijakan di Direktorat SMK Kemendikdasmen dan menempuh S2 Pendidikan Teknologi dan Kejuruan di Universitas Negeri Yogyakarta. Fokus saya: kredensial mikro guru, pembelajaran mendalam, dan pemanfaatan data untuk kebijakan SMK.",
+    "jabatan": "Penelaah Teknis Kebijakan",
     "ringkas": [
-      {"label": "Studi", "isi": "S2 Pendidikan Teknologi dan Kejuruan, UNY"},
-      {"label": "Bidang", "isi": "Kredensial mikro, pembelajaran mendalam, tracer study"},
-      {"label": "Kanal", "isi": "EzSains, video sains singkat"}
-    ]
+      {
+        "label": "Studi",
+        "isi": "S2 Pendidikan Teknologi dan Kejuruan, UNY"
+      },
+      {
+        "label": "Bidang",
+        "isi": "Kredensial mikro, pembelajaran mendalam, tracer study"
+      },
+      {
+        "label": "Kanal",
+        "isi": "EzSains, video sains singkat"
+      }
+    ],
+    "sorot_hero": "terus bertumbuh"
   },
   "tentang": {
     "judul": "Dari ruang kebijakan ke ruang praktik SMK",
@@ -20,24 +29,92 @@
       "Pekerjaan saya ada di titik temu antara kebijakan dan sekolah. Di Direktorat SMK saya terlibat dalam program peningkatan kompetensi guru, pengembangan dashboard profil guru, dan penyusunan materi Pembelajaran Mendalam untuk guru SMK.",
       "Di kampus, saya meneliti bagaimana program pelatihan guru benar-benar berhasil, bukan hanya terlaksana. Saya percaya keterampilan teknis guru tumbuh paling baik ketika pelatihannya dekat dengan dunia kerja dan diakui secara jelas."
     ],
-    "keahlian": ["Kredensial mikro", "Pembelajaran Mendalam", "Evaluasi program (CIPP)", "Tracer study", "Growth mindset", "Analisis data pendidikan"]
+    "keahlian": [
+      "Penyelarasan Pendidikan Vokasional berbasis Dunia Kerja",
+      "Peningkatan Kompetensi SDM Pendidikan Vokasional",
+      "Tracer Study"
+    ]
   },
   "fokus": [
-    {"tag": "Pengembangan guru", "judul": "Kredensial Mikro Guru SMK", "isi": "Program peningkatan kompetensi teknis guru SMK hasil kolaborasi Direktorat SMK dan LPDP, termasuk pemantauan dan evaluasinya."},
-    {"tag": "Pembelajaran", "judul": "LMS Pembelajaran Mendalam SMK", "isi": "Seri panduan Pembelajaran Mendalam untuk guru SMK beserta video narasumber dan uji keterbacaan materi."},
-    {"tag": "Data", "judul": "Dashboard Profil Guru SMK", "isi": "Rancangan satu peta data guru dan tenaga kependidikan SMK untuk mendukung keputusan pimpinan."},
-    {"tag": "Kajian", "judul": "Pemanfaatan Data Tracer Study", "isi": "Kajian lulusan SMK untuk mendorong kepala sekolah memimpin seperti CEO dan menjadikan SMK lebih adaptif."}
+    {
+      "tag": "Pengembangan guru",
+      "judul": "Kredensial Mikro Guru SMK",
+      "isi": "Program peningkatan kompetensi teknis guru SMK hasil kolaborasi Direktorat SMK dan LPDP, termasuk pemantauan dan evaluasinya."
+    },
+    {
+      "tag": "Pembelajaran",
+      "judul": "LMS Pembelajaran Mendalam SMK",
+      "isi": "Seri panduan Pembelajaran Mendalam untuk guru SMK beserta video narasumber dan uji keterbacaan materi."
+    },
+    {
+      "tag": "Data",
+      "judul": "Dashboard Profil Guru SMK",
+      "isi": "Rancangan satu peta data guru dan tenaga kependidikan SMK untuk mendukung keputusan pimpinan."
+    },
+    {
+      "tag": "Kajian",
+      "judul": "Pemanfaatan Data Tracer Study",
+      "isi": "Kajian lulusan SMK untuk mendorong kepala sekolah memimpin seperti CEO dan menjadikan SMK lebih adaptif."
+    }
   ],
   "kredensial": [
-    {"jenis": "pelatihan", "judul": "Wiyata Kinarya: Pengambilan Keputusan Level 1", "penerbit": "Pusat Pelatihan SDM, Kemendikdasmen", "terbit": "Desember 2026", "id": "[nomor sertifikat]", "tautan": "", "contoh": false},
-    {"jenis": "mikro", "judul": "[Nama kredensial mikro]", "penerbit": "[Lembaga/LMS penerbit]", "terbit": "[Bulan Tahun]", "id": "[ID badge]", "tautan": "", "contoh": true},
-    {"jenis": "kompetensi", "judul": "[Nama skema kompetensi]", "penerbit": "[LSP], berlisensi BNSP", "terbit": "[Bulan Tahun]", "id": "[nomor registrasi]", "tautan": "", "contoh": true}
+    {
+      "jenis": "pelatihan",
+      "judul": "Wiyata Kinarya: Pengambilan Keputusan Level 1",
+      "penerbit": "Pusat Pelatihan SDM, Kemendikdasmen",
+      "terbit": "Desember 2026",
+      "id": "[nomor sertifikat]",
+      "tautan": "",
+      "contoh": false
+    },
+    {
+      "jenis": "mikro",
+      "judul": "[Nama kredensial mikro]",
+      "penerbit": "[Lembaga/LMS penerbit]",
+      "terbit": "[Bulan Tahun]",
+      "id": "[ID badge]",
+      "tautan": "",
+      "contoh": true
+    },
+    {
+      "jenis": "kompetensi",
+      "judul": "[Nama skema kompetensi]",
+      "penerbit": "[LSP], berlisensi BNSP",
+      "terbit": "[Bulan Tahun]",
+      "id": "[nomor registrasi]",
+      "tautan": "",
+      "contoh": true
+    }
   ],
   "tulisan": [
-    {"jenis": "Jurnal", "judul": "Evaluasi Multidimensi Program SMK Pusat Keunggulan Pembelajaran Mendalam", "keterangan": "Jurnal Pendidikan Teknik Sipil (JPTS), UNY · evaluasi CIPP, metode campuran", "status": "Dalam revisi", "tautan": ""},
-    {"jenis": "White paper", "judul": "Strengthening Good Practices in Implementing Micro-Credentials for SMK Teachers", "keterangan": "White Paper: Vocational Education Policy", "status": "", "tautan": ""},
-    {"jenis": "Buku · bab", "judul": "Guru yang Terus Bertumbuh: Ekosistem Kredensial Mikro dan Stackable Digital Badges bagi Guru SMK", "keterangan": "Dalam Arsitektur Ekosistem Pendidikan SMK Masa Depan (tim penulis)", "status": "", "tautan": ""},
-    {"jenis": "Buku · bab", "judul": "Reskilling dan Upskilling Berkelanjutan", "keterangan": "Dalam Bukan Sekadar Terampil: Growth Mindset dalam Pendidikan Vokasi (tim penulis)", "status": "", "tautan": ""}
+    {
+      "jenis": "Jurnal",
+      "judul": "Evaluasi Multidimensi Program SMK Pusat Keunggulan Pembelajaran Mendalam",
+      "keterangan": "Jurnal Pendidikan Teknik Sipil (JPTS), UNY · evaluasi CIPP, metode campuran",
+      "status": "Dalam revisi",
+      "tautan": ""
+    },
+    {
+      "jenis": "White paper",
+      "judul": "Strengthening Good Practices in Implementing Micro-Credentials for SMK Teachers",
+      "keterangan": "White Paper: Vocational Education Policy",
+      "status": "",
+      "tautan": ""
+    },
+    {
+      "jenis": "Buku · bab",
+      "judul": "Guru yang Terus Bertumbuh: Ekosistem Kredensial Mikro dan Stackable Digital Badges bagi Guru SMK",
+      "keterangan": "Dalam Arsitektur Ekosistem Pendidikan SMK Masa Depan (tim penulis)",
+      "status": "",
+      "tautan": ""
+    },
+    {
+      "jenis": "Buku · bab",
+      "judul": "Reskilling dan Upskilling Berkelanjutan",
+      "keterangan": "Dalam Bukan Sekadar Terampil: Growth Mindset dalam Pendidikan Vokasi (tim penulis)",
+      "status": "",
+      "tautan": ""
+    }
   ],
   "riset": {
     "judul": "Apa yang membuat pelatihan guru berhasil?",
@@ -47,14 +124,37 @@
     ]
   },
   "kegiatan": [
-    {"tanggal": "13 Nov 2026", "judul": "Uji Keterbacaan LMS Pembelajaran Mendalam di SMK", "peran": "Notulis", "keterangan": "Direktorat SMK · Bandung · bersama tim penulis, tim LMS, dan guru dari 16 SMK", "contoh": false},
-    {"tanggal": "31 Okt 2026", "judul": "Produksi video narasumber Panduan Pembelajaran Mendalam (Prof. Suyanto)", "peran": "Tim pelaksana", "keterangan": "Direktorat SMK · BBPPMPV Seni dan Budaya", "contoh": false},
-    {"tanggal": "[Tgl]", "judul": "[Judul webinar]", "peran": "Peserta", "keterangan": "[Penyelenggara] · daring", "contoh": true}
+    {
+      "tanggal": "13 Nov 2026",
+      "judul": "Uji Keterbacaan LMS Pembelajaran Mendalam di SMK",
+      "peran": "Notulis",
+      "keterangan": "Direktorat SMK · Bandung · bersama tim penulis, tim LMS, dan guru dari 16 SMK",
+      "contoh": false
+    },
+    {
+      "tanggal": "31 Okt 2026",
+      "judul": "Produksi video narasumber Panduan Pembelajaran Mendalam (Prof. Suyanto)",
+      "peran": "Tim pelaksana",
+      "keterangan": "Direktorat SMK · BBPPMPV Seni dan Budaya",
+      "contoh": false
+    },
+    {
+      "tanggal": "[Tgl]",
+      "judul": "[Judul webinar]",
+      "peran": "Peserta",
+      "keterangan": "[Penyelenggara] · daring",
+      "contoh": true
+    }
   ],
   "ezsains": {
     "judul": "EzSains: sains itu mudah dan menyenangkan",
     "isi": "Di luar pekerjaan, saya membuat video animasi pendek 30 detik sampai 1 menit yang menjelaskan fenomena sehari-hari dengan konsep fisika, kimia, dan matematika sekolah.",
-    "alur": ["Fenomena yang bikin penasaran", "Konsep di baliknya", "Bukti di dunia nyata", "Kesimpulan singkat"],
+    "alur": [
+      "Fenomena yang bikin penasaran",
+      "Konsep di baliknya",
+      "Bukti di dunia nyata",
+      "Kesimpulan singkat"
+    ],
     "contoh_video": "Kenapa es batu mengapung?",
     "tautan": ""
   },
